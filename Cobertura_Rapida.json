@@ -1,0 +1,22 @@
+{
+  "macroName": "Cobertura Rápida",
+  "macroDescription": "Ativa cobertura no Free Fire",
+  "macroCategory": "Games",
+  "triggers": [
+    {
+      "type": "HARDWARE_BUTTON",
+      "button": "VOLUME_DOWN",
+      "description": "Pressione Volume Down"
+    }
+  ],
+  "actions": [
+    {
+      "type": "INTERACTION_TAP",
+      "coordinateX": 270,
+      "coordinateY": 700,
+      "duration": 100,
+      "description": "Toque no botão de cobertura"
+    }
+  ],
+  "enabled": true
+}
