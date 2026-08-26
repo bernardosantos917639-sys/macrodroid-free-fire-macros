@@ -1,0 +1,36 @@
+{
+  "macroName": "Cobertura + Movimento",
+  "macroDescription": "Cobertura seguida de movimento lateral",
+  "macroCategory": "Games",
+  "triggers": [
+    {
+      "type": "HARDWARE_BUTTON",
+      "button": "VOLUME_UP",
+      "description": "Pressione Volume Up"
+    }
+  ],
+  "actions": [
+    {
+      "type": "INTERACTION_TAP",
+      "coordinateX": 270,
+      "coordinateY": 700,
+      "duration": 100,
+      "description": "Toque no botão de cobertura"
+    },
+    {
+      "type": "DELAY",
+      "delayMs": 200,
+      "description": "Aguarde animação"
+    },
+    {
+      "type": "INTERACTION_SWIPE",
+      "startX": 200,
+      "startY": 400,
+      "endX": 350,
+      "endY": 400,
+      "duration": 300,
+      "description": "Movimento lateral"
+    }
+  ],
+  "enabled": true
+}
